@@ -40,7 +40,7 @@
   });
 })();
 /* 문의하기: 전화·문자 연결 (번호를 넣으면 켜짐) */
-(function(){var PHONE='';var b=document.getElementById('askBtn');if(!b||!PHONE)return;var n=PHONE.replace(/[^0-9]/g,'');
+(function(){var PHONE='010-2731-7714';var b=document.getElementById('askBtn');if(!b||!PHONE)return;var n=PHONE.replace(/[^0-9]/g,'');
   var sh=document.createElement('div');sh.className='asksheet';sh.hidden=true;
   sh.innerHTML='<div class="askbox" role="dialog" aria-label="문의하기"><b>문의하기</b><span>'+PHONE+'</span><a class="btn pri" href="tel:'+n+'">전화하기</a><a class="btn sec" href="sms:'+n+'">문자 보내기</a><button type="button" class="askx">닫기</button></div>';
   document.body.appendChild(sh);b.addEventListener('click',function(e){e.preventDefault();sh.hidden=false});
