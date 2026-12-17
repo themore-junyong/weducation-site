@@ -7,9 +7,6 @@
   --f-body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#121214; --paper:#1b1b1f; --ink:#f2f1ee; --soft:#a9a8b0; --line:#2e2e34;
-  --accent:#ffc93c; --accent-ink:#16161a; --accent-soft:#3a3014; --mark:#c99a1e; --mark-ink:#16161a; --brand:#ffc93c; --brand-ink:#16161a; --label:#ffc93c; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#121214; --paper:#1b1b1f; --ink:#f2f1ee; --soft:#a9a8b0; --line:#2e2e34;
   --accent:#ffc93c; --accent-ink:#16161a; --accent-soft:#3a3014; --mark:#c99a1e; --mark-ink:#16161a; --brand:#ffc93c; --brand-ink:#16161a; --label:#ffc93c; color-scheme:dark}
