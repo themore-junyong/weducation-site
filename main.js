@@ -39,3 +39,9 @@
       .catch(function(){st.className='status err';st.textContent='보내지 못했습니다. 잠시 뒤 다시 누르시거나 weducation27@gmail.com 로 메일 주세요.';btn.disabled=false;btn.textContent='문의 보내기'});
   });
 })();
+/* 문의하기: 전화·문자 연결 (번호를 넣으면 켜짐) */
+(function(){var PHONE='';var b=document.getElementById('askBtn');if(!b||!PHONE)return;var n=PHONE.replace(/[^0-9]/g,'');
+  var sh=document.createElement('div');sh.className='asksheet';sh.hidden=true;
+  sh.innerHTML='<div class="askbox" role="dialog" aria-label="문의하기"><b>문의하기</b><span>'+PHONE+'</span><a class="btn pri" href="tel:'+n+'">전화하기</a><a class="btn sec" href="sms:'+n+'">문자 보내기</a><button type="button" class="askx">닫기</button></div>';
+  document.body.appendChild(sh);b.addEventListener('click',function(e){e.preventDefault();sh.hidden=false});
+  sh.addEventListener('click',function(e){if(e.target===sh||e.target.className==='askx')sh.hidden=true});})();
