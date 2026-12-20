@@ -45,3 +45,5 @@
   sh.innerHTML='<div class="askbox" role="dialog" aria-label="문의하기"><b>문의하기</b><span>'+PHONE+'</span><a class="btn pri" href="tel:'+n+'">전화하기</a><a class="btn sec" href="sms:'+n+'">문자 보내기</a><button type="button" class="askx">닫기</button></div>';
   document.body.appendChild(sh);b.addEventListener('click',function(e){e.preventDefault();sh.hidden=false});
   sh.addEventListener('click',function(e){if(e.target===sh||e.target.className==='askx')sh.hidden=true});})();
+/* 대표 프로그램에서 넘어오면 주제 칸 채우기 */
+(function(){var t=document.getElementById('topic');if(!t)return;var p=new URLSearchParams(location.search).get('p');if(p&&!t.value)t.value='['+p+'] 프로그램을 문의합니다. ';})();

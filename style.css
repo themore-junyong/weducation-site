@@ -331,3 +331,16 @@ nav.menu a[aria-current]{font-weight:700;border-bottom:2px solid var(--brand)}
 .plan .meta b{color:var(--ink);margin-right:6px}
 .undec{display:flex;gap:8px;align-items:center;font-size:.88rem;font-weight:500;color:var(--soft);margin:2px 0 6px}
 .f .undec{display:flex !important;justify-content:flex-start;width:auto}.f .undec input{width:18px !important;height:18px;padding:0;margin:0;flex:none;min-height:0}
+/* 대표 프로그램 6 */
+.feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--brand);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.fcard .fno{font-family:var(--f-mono);font-weight:700;color:var(--label);font-size:.82rem}
+.fcard b{font-family:var(--f-display);font-weight:800;font-size:1.12rem;line-height:1.35}
+.fcard .sub{font-size:.88rem;font-weight:700;color:var(--label)}
+.fcard dl{margin:10px 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:.88rem}
+.fcard dt{font-weight:700;color:var(--ink);white-space:nowrap}
+.fcard dd{margin:0;color:var(--soft)}
+.fcard .flink{margin-top:auto;font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);padding-top:10px}
+.fcard .flink::after{content:" →"}
+@media (max-width:960px){.feat{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.feat{grid-template-columns:1fr}.fcard dl{grid-template-columns:1fr;gap:2px}.fcard dd{margin-bottom:6px}}
