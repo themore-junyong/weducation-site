@@ -317,3 +317,4 @@ nav.menu a[aria-current]{font-weight:700;border-bottom:2px solid var(--brand)}
 .askbox b{font-size:1.15rem}.askbox span{color:var(--soft);font-weight:700}
 .askbox .btn{justify-content:center}.askx{border:0;background:none;color:var(--soft);padding:8px;font:inherit;cursor:pointer}
 @media (min-width:861px){.asksheet{align-items:center}}
+.feed li{grid-template-columns:7.2em 1fr}.feed time{font-size:.8rem}
