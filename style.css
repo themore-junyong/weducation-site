@@ -318,3 +318,16 @@ nav.menu a[aria-current]{font-weight:700;border-bottom:2px solid var(--brand)}
 .askbox .btn{justify-content:center}.askx{border:0;background:none;color:var(--soft);padding:8px;font:inherit;cursor:pointer}
 @media (min-width:861px){.asksheet{align-items:center}}
 .feed li{grid-template-columns:7.2em 1fr}.feed time{font-size:.8rem}
+/* 컨설팅 반영 */
+.hero .promise{margin:10px 0 0;font-size:.9rem;font-weight:700;color:var(--brand-ink);opacity:.85}
+.diff{padding:44px 0 8px}
+.diffgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dcard{border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:12px;padding:20px 22px;background:#fff}
+.dcard .dno{font-family:var(--f-mono);font-weight:700;color:var(--label);font-size:.85rem}
+.dcard h3{font-size:1.15rem;margin:4px 0 6px}
+.dcard p{margin:0;color:var(--soft);font-size:.93rem}
+@media (max-width:860px){.diffgrid{grid-template-columns:1fr}}
+.plan .meta{font-size:.85rem;color:var(--soft);margin:12px 0 0}
+.plan .meta b{color:var(--ink);margin-right:6px}
+.undec{display:flex;gap:8px;align-items:center;font-size:.88rem;font-weight:500;color:var(--soft);margin:2px 0 6px}
+.f .undec{display:flex !important;justify-content:flex-start;width:auto}.f .undec input{width:18px !important;height:18px;padding:0;margin:0;flex:none;min-height:0}
