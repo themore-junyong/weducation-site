@@ -354,3 +354,4 @@ nav.menu a[aria-current]{font-weight:700;border-bottom:2px solid var(--brand)}
 .ggrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;background:var(--paper)}
 .ggrid figcaption{font-size:.85rem;color:var(--soft,#555);margin-top:6px}
 @media (max-width:860px){.ggrid{grid-template-columns:1fr 1fr}}
+.rcol li.lg img[src$="hanam.svg"]{max-height:60px}
